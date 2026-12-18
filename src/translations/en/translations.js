@@ -1,5 +1,5 @@
 export const translations = {
-  documentTitle: 'Sarah Quartetto, websites — codelle',
+  documentTitle: 'codelle - Sarah Quartetto',
 
   // Navigation
   nav: {
