@@ -16,6 +16,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Baltime";
+  src: url("/fonts/Baltime.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   html,
   body {
@@ -1098,5 +1106,395 @@
   .skill-chip-icon,
   .skill-petal {
     animation: none !important;
+  }
+}
+
+.compact-vortex {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  z-index: 0;
+  width: min(68rem, 150%);
+  height: min(42rem, 115vw);
+  transform: translate(-50%, -42%);
+  pointer-events: none;
+  background: radial-gradient(
+    circle at center,
+    #faf8f3 0%,
+    #faf8f3 18%,
+    rgba(253, 228, 156, 0.55) 32%,
+    rgba(245, 140, 118, 0.55) 52%,
+    rgba(101, 118, 32, 0.42) 78%,
+    rgba(101, 118, 32, 0.28) 100%
+  );
+  -webkit-mask-image: url('/spirale-pinceau-logo-codelle.png');
+  mask-image: url('/spirale-pinceau-logo-codelle.png');
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.header-contact.floating-say-hi {
+  min-height: 2.4rem;
+  padding: 0.4rem 0.85rem 0.4rem 1.55rem;
+  font-size: 0.875rem;
+  transform: rotate(5deg);
+}
+
+.header-contact .floating-say-hi__badge {
+  width: 1.65rem;
+  height: 1.65rem;
+  top: -0.4rem;
+  left: -0.35rem;
+}
+
+.header-contact.floating-say-hi.is-visible {
+  transform: rotate(5deg) translateY(0);
+}
+
+.header-contact.floating-say-hi.is-visible:hover {
+  transform: rotate(0deg) translateY(0);
+}
+
+@media (min-width: 640px) {
+  .header-contact.floating-say-hi {
+    min-height: 2.65rem;
+    padding: 0.5rem 1rem 0.5rem 1.75rem;
+    font-size: 0.95rem;
+  }
+
+  .header-contact .floating-say-hi__badge {
+    width: 1.85rem;
+    height: 1.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-contact.floating-say-hi,
+  .header-contact.floating-say-hi.is-visible,
+  .header-contact.floating-say-hi.is-visible:hover {
+    transform: none;
+  }
+}
+
+@font-face {
+  font-family: "Compact Display";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/newsreader/v26/cY9AfjOCX1hbuyalUrK4397yjIJFJpc.woff2") format("woff2");
+  unicode-range: U+004A, U+0051, U+006A;
+}
+
+@font-face {
+  font-family: "Compact Display";
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/newsreader/v26/cY9CfjOCX1hbuyalUrK439vCjohCBJWxZA.woff2") format("woff2");
+  unicode-range: U+004A, U+0051, U+006A;
+}
+
+@font-face {
+  font-family: "Compact Display";
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/newsreader/v26/cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMz2SOZA.ttf") format("truetype");
+  unicode-range: U+0065, U+0066, U+00E8-00EB;
+}
+
+.compact-page {
+  font-family: "Atkinson Hyperlegible", "DM Sans", sans-serif;
+  color: #2c3329;
+  background: #f7f3ec;
+}
+
+.compact-page :focus-visible {
+  outline: 2px solid #2c3329;
+  outline-offset: 3px;
+}
+
+@media (max-width: 320px) {
+  #compact-hero-title {
+    font-size: calc((100vw - 3rem) / 16.05);
+  }
+}
+
+.hero-section {
+  position: relative;
+  isolation: isolate;
+  background:
+    linear-gradient(rgba(122, 141, 111, 0.16) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(90deg, rgba(122, 141, 111, 0.16) 1px, transparent 1px) 0 0 / 64px 64px,
+    #f7f3ec;
+}
+
+/* pois-droit : grille de pois. pois-random : pois dispersés. */
+.hero-section.pois-droit {
+  background-image: radial-gradient(circle, #edd4c8 0 3px, transparent 5.5px);
+  background-size: 56px 56px;
+  background-position: 0 20px;
+}
+
+.hero-section.pois-random {
+  background-image: url("/pois-eparpilles.svg?v=3");
+  background-repeat: repeat;
+  background-size: 1440px 1280px;
+  background-position: 0 24px;
+}
+
+@media (prefers-contrast: more) {
+  .hero-section,
+  .hero-section.pois-droit,
+  .hero-section.pois-random {
+    background: #f7f3ec;
+  }
+}
+
+.compact-display {
+  font-family: "Compact Display", "Fraunces", Georgia, serif;
+  font-weight: 450;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 100, "WONK" 0;
+}
+
+.compact-bricolage {
+  font-family: "Bricolage Grotesque", "DM Sans", sans-serif;
+  font-weight: 500;
+  font-optical-sizing: auto;
+}
+
+.compact-milk {
+  font-family: "Milk And Honey", "Bricolage Grotesque", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0, "dlig" 0, "calt" 0;
+}
+
+.compact-form-title-wrap {
+  container-type: inline-size;
+}
+
+.compact-form-title {
+  white-space: nowrap;
+  font-size: clamp(0.95rem, 6.2cqi, 1.7rem);
+}
+
+.compact-hero-fraunces {
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 70, "WONK" 1, "opsz" 72;
+}
+
+.compact-display-firm {
+  font-weight: 550;
+}
+
+.compact-title-bold {
+  font-weight: 450;
+}
+
+.compact-logo-text,
+.compact-lead span {
+  color: inherit;
+  -webkit-text-fill-color: currentColor;
+  font-style: normal;
+  font-weight: inherit;
+}
+
+.compact-hand {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.compact-baltime {
+  font-family: "Baltime", "Caveat", cursive;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.compact-wordmark {
+  display: block;
+  width: 100%;
+  background: #f7f3ec;
+  -webkit-mask-image: url("/codelle-logo-degrade-corail.png");
+  mask-image: url("/codelle-logo-degrade-corail.png");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.compact-wordmark-stroke {
+  filter:
+    drop-shadow(1px 0 0 #2c3329)
+    drop-shadow(-1px 0 0 #2c3329)
+    drop-shadow(0 1px 0 #2c3329)
+    drop-shadow(0 -1px 0 #2c3329)
+    drop-shadow(0.7px 0.7px 0 #2c3329)
+    drop-shadow(-0.7px 0.7px 0 #2c3329)
+    drop-shadow(0.7px -0.7px 0 #2c3329)
+    drop-shadow(-0.7px -0.7px 0 #2c3329);
+}
+
+.compact-wordmark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0;
+}
+
+.compact-photo-orange {
+  box-sizing: border-box;
+  padding: 12px;
+  background: #e9b14a;
+  border: 4px solid #c2513a;
+}
+
+.compact-photo-ring {
+  position: relative;
+  box-sizing: border-box;
+  padding: 9px;
+  background: #f7f3ec;
+  border: 2px solid #1b6931;
+}
+
+.compact-photo-ring > img:first-child {
+  box-shadow: 0 0 0 2px #2c3329;
+}
+
+.carousel-slide.is-smooth {
+  transition:
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.7s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-slide.is-smooth {
+    transition: none;
+  }
+}
+
+.carousel-fade {
+  animation: carousel-fade 0.45s ease;
+}
+
+@keyframes carousel-fade {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.carousel-card {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-fade {
+    animation: none;
+  }
+
+  .carousel-card {
+    transition: none;
+  }
+}
+
+.compact-bee-wing-a,
+.compact-bee-wing-b {
+  transform-box: view-box;
+  animation-duration: 0.16s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.compact-bee-wing-a {
+  transform-origin: 64.6px 53.9px;
+  animation-name: compact-bee-flap-a;
+}
+
+.compact-bee-wing-b {
+  transform-origin: 67.9px 54.7px;
+  animation-name: compact-bee-flap-b;
+  animation-delay: -0.03s;
+}
+
+.compact-page.is-paused .compact-access-fig,
+.compact-page.is-paused .compact-pen,
+.compact-page.is-paused .compact-pen-line,
+.compact-page.is-paused .compact-edel-all,
+.compact-page.is-paused .compact-edel-head,
+.compact-page.is-paused .compact-bee-wing-a,
+.compact-page.is-paused .compact-bee-wing-b {
+  animation-play-state: paused;
+}
+
+@keyframes compact-bee-flap-a {
+  from { transform: rotate(-24deg); }
+  to { transform: rotate(14deg); }
+}
+
+@keyframes compact-bee-flap-b {
+  from { transform: rotate(-16deg); }
+  to { transform: rotate(22deg); }
+}
+
+.compact-bee.is-perched .compact-bee-wing-a,
+.compact-bee.is-perched .compact-bee-wing-b {
+  animation-play-state: paused;
+}
+
+.codelle-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f3ec;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.codelle-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.codelle-loader-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .codelle-loader {
+    transition: none;
+  }
+}
+
+.section-title.section-title--compact {
+  -webkit-text-stroke-width: 2px;
+}
+
+@media (min-width: 1024px) {
+  .section-title.section-title--compact {
+    -webkit-text-stroke-width: 2.5px;
   }
 }

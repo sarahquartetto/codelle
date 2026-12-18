@@ -1,4 +1,6 @@
 export const translations = {
+  documentTitle: 'Sarah Quartetto, sites web — codelle',
+
   // Navigation
   nav: {
     home: 'Accueil',
@@ -90,6 +92,83 @@ export const translations = {
   sayHi: {
     label: 'oh hello!',
     aria: 'Oh hello — aller au contact'
+  },
+
+  compact: {
+    intro: 'Moi, c\'est Sarah. <span class="font-semibold text-ink">Développeuse full stack</span> en Suisse — je conçois, intègre et mets en ligne des sites clairs, soignés, faits pour durer.',
+    greeting: 'Bonjour, je suis Sarah.',
+    welcome: 'Je crée des sites web avec une approche humaine.',
+    headline: [
+      {
+        parts: [
+          { text: 'Des sites à votre ', tone: 'inkBold' },
+          { text: 'image', tone: 'mission' },
+          { text: ',', tone: 'inkBold' },
+        ],
+      },
+      {
+        parts: [
+          { text: 'au service de votre ', tone: 'ink' },
+          { text: 'mission', tone: 'mission' },
+          { text: '!', tone: 'ink' },
+        ],
+      },
+    ],
+    badges: [
+      {
+        title: 'Hébergé en Suisse',
+        text: 'Votre site et vos données restent en Suisse, chez Infomaniak, un hébergeur éthique et engagé.',
+      },
+      {
+        title: 'Simple à gérer',
+        text: 'Je crée des sites que vous pourrez faire vivre vous-même. Je vous forme et vous accompagne après la mise en ligne.',
+      },
+      {
+        title: 'Accessible à tous',
+        text: 'Conçu pour répondre aux normes d\'accessibilité WCAG 2.2 : des sites clairs et utilisables par tous.',
+      },
+    ],
+    projectsLabel: 'Projets en vedette',
+    strengthsLabel: 'Atouts',
+    projectStatus: 'Projet {current} sur {total}',
+    aboutEyebrow: 'À propos',
+    aboutTitle: ['Moi, c\'est Sarah.', 'Je code dans l\'ombre,', 'vous brillez en ligne.'],
+    aboutParagraphs: [
+      'Après 15 ans de carrière dans les secteurs de la production audiovisuelle, du marketing et de la communication digitale, j\'ai fait du développement web mon métier. Au fil de mes expériences, j\'ai eu la chance de travailler avec des personnes d\'horizons et de cultures très variés, ce qui m\'a appris à adapter ma communication à chacun et à être à l\'écoute des besoins de mes clients. C\'est ce qui guide mon approche.',
+      'Je prends le temps de comprendre votre univers, votre public et vos objectifs, pour construire un site sur mesure, à votre image.',
+      'Votre site est souvent le premier contact avec vos clients, patients, familles ou donateurs. Il doit inspirer confiance, refléter vos valeurs et rendre l\'information simple à trouver.',
+      'Autodidacte dans l\'âme, je me forme en continu et j\'accorde une grande importance à la qualité. Chaque site est testé avec soin avant sa mise en ligne, et son référencement (SEO) est travaillé en profondeur pour aider vos visiteurs à vous trouver sur Google. Lors de la remise du site, je veille à ce que vous puissiez le gérer facilement et en toute autonomie.',
+    ],
+    formNamePlaceholder: '(obligatoire)',
+    formEmailLabel: 'Adresse e-mail',
+    formEmailPlaceholder: 'Exemple : nom@exemple.ch',
+    opensNewTab: 'ouvre un nouvel onglet',
+    accessibilityStatement: 'Déclaration d’accessibilité',
+    formFile: 'nouveau-message.txt',
+    formTitleBefore: 'Parlons de ',
+    formTitleEm: 'votre projet',
+    formLead: 'Une idée, un site à créer ou à refaire ? Je vous réponds sous 24 heures.',
+    formRequired: 'Champ obligatoire',
+    formNameError: 'Indiquez votre nom.',
+    formEmailError: 'Indiquez votre adresse e-mail.',
+    formEmailInvalid: 'Cette adresse e-mail n’est pas valide. Vérifiez le format, par exemple nom@exemple.ch.',
+    formMessageError: 'Décrivez votre projet.',
+    formDirect: 'Ou écrivez-moi à',
+    motionStart: 'Lancer les animations',
+    motionStop: 'Arrêter les animations',
+    prevProject: 'Projet précédent',
+    nextProject: 'Projet suivant',
+    footerLegal: 'Mentions légales',
+    footerPrivacy: 'Confidentialité',
+    kickers: {
+      'idh-suisse': 'Association · Bolivie',
+      'le-carrosse': 'Boutique · Suisse',
+    },
+    tags: {
+      Design: 'Design',
+      Integration: 'Intégration',
+      Deploiement: 'Déploiement',
+    },
   },
 
   // Footer

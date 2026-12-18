@@ -1,4 +1,6 @@
 export const translations = {
+  documentTitle: 'Sarah Quartetto, websites — codelle',
+
   // Navigation
   nav: {
     home: 'Home',
@@ -90,6 +92,77 @@ export const translations = {
   sayHi: {
     label: 'say hi!',
     aria: 'Say hi — go to contact'
+  },
+
+  compact: {
+    intro: 'I\'m Sarah, a <span class="font-semibold text-ink">full stack developer</span> in Switzerland — I design, build, and launch clear websites, careful and made to last.',
+    greeting: "Hello, I'm Sarah.",
+    welcome: 'I make websites with a human approach.',
+    headline: [
+      { text: 'Websites as unique as you are,', tone: 'inkBold' },
+      {
+        parts: [
+          { text: 'built around your ', tone: 'ink' },
+          { text: 'mission', tone: 'mission' },
+          { text: '!', tone: 'ink' },
+        ],
+      },
+    ],
+    badges: [
+      {
+        title: 'Hosted in Switzerland',
+        text: 'Your website and your data stay in Switzerland, with Infomaniak, an ethical and committed host.',
+      },
+      {
+        title: 'Simple to manage',
+        text: 'I build websites you can keep alive yourself. I train you and support you after launch.',
+      },
+      {
+        title: 'Accessible to everyone',
+        text: 'Designed to meet WCAG 2.2 accessibility standards: clear websites that everyone can use.',
+      },
+    ],
+    projectsLabel: 'Featured projects',
+    strengthsLabel: 'Strengths',
+    projectStatus: 'Project {current} of {total}',
+    aboutEyebrow: 'About',
+    aboutTitle: ['Hi, I\'m Sarah.', 'I code in the dark', 'so you can shine online.'],
+    aboutParagraphs: [
+      'After 15 years working in audiovisual production, marketing and digital communication, I made web development my profession. Along the way, I\'ve been lucky to work with people from a wide range of backgrounds and cultures. It taught me to adapt the way I communicate to each person and to truly listen to my clients\' needs. That\'s what guides my approach.',
+      'I take the time to understand your world, your audience and your goals, so I can build a tailor-made website that reflects who you are.',
+      'Your website is often the first point of contact with your clients, patients, families or donors. It needs to inspire trust, reflect your values and make information easy to find.',
+      'Self-taught at heart, I keep learning every day and care deeply about quality. Every website is carefully tested before it goes live, and its SEO is thoroughly optimised to help visitors find you on Google. When I hand over your site, I make sure you can manage it easily and independently.',
+    ],
+    formNamePlaceholder: '(required)',
+    formEmailLabel: 'Email address',
+    formEmailPlaceholder: 'Example: name@example.com',
+    opensNewTab: 'opens in a new tab',
+    accessibilityStatement: 'Accessibility statement',
+    formFile: 'new-message.txt',
+    formTitleBefore: 'Let\'s talk about ',
+    formTitleEm: 'your project',
+    formLead: 'An idea, a website to create or redo? I reply within 24 hours.',
+    formRequired: 'Required field',
+    formNameError: 'Enter your name.',
+    formEmailError: 'Enter your email address.',
+    formEmailInvalid: 'This email address is not valid. Check the format, for example name@example.com.',
+    formMessageError: 'Describe your project.',
+    formDirect: 'Or email me at',
+    motionStart: 'Play animations',
+    motionStop: 'Stop animations',
+    prevProject: 'Previous project',
+    nextProject: 'Next project',
+    footerLegal: 'Legal notice',
+    footerPrivacy: 'Privacy',
+    kickers: {
+      'idh-suisse': 'Charity · Bolivia',
+      'le-carrosse': 'Shop · Switzerland',
+    },
+    tags: {
+      Design: 'Design',
+      Integration: 'Integration',
+      Deploiement: 'Deployment',
+    },
   },
 
   // Footer

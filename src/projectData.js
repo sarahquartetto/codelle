@@ -1,5 +1,5 @@
-import idhImg from './assets/idh.png'
-import leCarrosseImg from './assets/le-carrosse.png'
+import idhImg from './assets/screenshot-idh.png'
+import leCarrosseImg from './assets/screenshot-le-carrosse.png'
 
 const projects = [
   {
@@ -15,7 +15,7 @@ const projects = [
     tags: ['Design', 'Integration', 'Deploiement'],
     demo: 'https://idhsuisse.ch',
     image: idhImg,
-    imagePosition: 'left top'
+    imagePosition: 'center top'
   },
   {
     slug: 'le-carrosse',

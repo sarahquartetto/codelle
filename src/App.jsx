@@ -1,17 +1,14 @@
-import React from 'react'
 import { LanguageProvider } from './contexts/LanguageContext'
-import { BrowserRouter } from 'react-router-dom'
-import Portfolio from './portfolio/Portfolio.jsx'
-import SplashScreen from './portfolio/SplashScreen.jsx'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import CompactPortfolio from './portfolio/compact/CompactPortfolio.jsx'
 
 function App() {
-  const [splashDone, setSplashDone] = React.useState(false)
-
   return (
     <LanguageProvider>
       <BrowserRouter>
-        {!splashDone && <SplashScreen onFinish={() => setSplashDone(true)} />}
-        <Portfolio />
+        <Routes>
+          <Route path="*" element={<CompactPortfolio />} />
+        </Routes>
       </BrowserRouter>
     </LanguageProvider>
   )
